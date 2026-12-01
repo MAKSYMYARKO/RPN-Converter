@@ -27,10 +27,4 @@ A simple Python program for converting mathematical expressions between infix no
 - Stack data structure
 - Algorithms
 
-## How to run
 
-Run the following command:
-
-```bash
-python converter.py
-```
